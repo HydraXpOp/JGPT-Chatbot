@@ -1,0 +1,55 @@
+
+# ==============================
+# JGPT - Git Ignore
+# ==============================
+
+# Private configuration
+/config.php
+/jgpt-private/
+/.env
+/.env.*
+
+# Secrets and credentials
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs
+*.log
+logs/
+
+# Backups and temporary files
+*.bak
+*.old
+*.tmp
+*.swp
+*.sql.gz
+*.dump
+*.zip
+
+# Database exports
+database/*.sql
+!database/schema.sql
+
+# PHP runtime files
+/session/
+sessions/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Temporary test files
+test-*.php
+db-check-once.php
