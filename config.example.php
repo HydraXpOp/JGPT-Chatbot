@@ -1,0 +1,25 @@
+<?php
+declare(strict_types=1);
+return [
+    'db_host' => 'localhost',
+    'db_port' => 3306,
+    'db_name' => 'REPLACE_WITH_CPANEL_DB_NAME',
+    'db_user' => 'REPLACE_WITH_CPANEL_DB_USER',
+    'db_pass' => 'REPLACE_WITH_DB_USER_PASSWORD',
+    'cloudflare_account_id' => 'REPLACE_WITH_ACCOUNT_ID',
+    'cloudflare_api_token' => 'REPLACE_WITH_WORKERS_AI_TOKEN',
+    'cloudflare_model' => '@cf/zai-org/glm-4.7-flash',
+    'force_https' => true,
+    'app_secret' => 'REPLACE_WITH_64_HEX_CHARACTERS',
+    'timezone' => 'UTC',
+    'user_daily_limit' => 10,
+    'site_daily_request_limit' => 20,
+    'site_per_minute_limit' => 2,
+    'queue_wait_seconds' => 20,
+    'max_message_chars' => 1600,
+    'history_messages' => 8,
+    'history_message_chars' => 1200,
+    'max_completion_tokens' => 450,
+    'api_connect_timeout' => 15,
+    'api_timeout' => 100,
+];
