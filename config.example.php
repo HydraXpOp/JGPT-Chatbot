@@ -19,7 +19,7 @@ return [
     'max_message_chars' => 1600,
     'history_messages' => 8,
     'history_message_chars' => 1200,
-    'max_completion_tokens' => 450,
+    'max_completion_tokens' => 2048,
     'api_connect_timeout' => 15,
-    'api_timeout' => 100,
+    'api_timeout' => 150,
 ];
